@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Chef Dashboard - HomeChef</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <header>
+      <div class="container nav">
+        <div class="logo">Home<span>Chef</span></div>
+        <nav>
+          <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="chefs.html">Chefs</a></li>
+            <li><a href="cart.html">Cart</a></li>
+            <li><a href="help.html">Help</a></li>
+          </ul>
+        </nav>
+        <div class="nav-cta">
+          <span data-auth-nav class="chip">Login / Sign up</span>
+        </div>
+      </div>
+    </header>
+
+    <main class="container">
+      <section class="page-header">
+        <div class="breadcrumbs">
+          <a href="index.html" class="link">Home</a> · Chef dashboard
+        </div>
+        <h1>Your kitchen overview</h1>
+        <p class="section-subtitle">
+          Quick snapshot of your home kitchen, contact details and cook bookings.
+        </p>
+      </section>
+
+      <section>
+        <div class="chef-grid">
+          <article class="chef-card">
+            <h3>Today’s orders</h3>
+            <p class="mt-1">Live orders will appear here in a real app.</p>
+          </article>
+          <article class="chef-card">
+            <h3>Top dishes</h3>
+            <p class="mt-1">
+              Showcase your 3–5 signature dishes for repeat guests.
+            </p>
+          </article>
+          <article class="chef-card">
+            <h3>Earnings snapshot</h3>
+            <p class="mt-1">
+              Track total earnings and repeat guests once orders arrive.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <!-- Chef contact info -->
+      <section>
+        <h2>Chef contact information</h2>
+        <p class="section-subtitle">
+          These details are visible to you and can be shared with guests if needed.
+        </p>
+        <div class="chef-grid">
+          <article class="chef-card">
+            <h3 id="chefNameDisplay">Chef</h3>
+            <p class="mt-1">
+              <strong>Email:</strong> <span id="chefEmailDisplay">—</span><br />
+              <strong>Primary cuisine:</strong>
+              <span id="chefCuisineDisplay">—</span><br />
+              <strong>City / Area:</strong>
+              <span id="chefCityDisplay">—</span>
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <!-- Cook booking option -->
+      <section>
+        <h2>Cook booking requests</h2>
+        <p class="section-subtitle">
+          Allow guests to request you for private cooking sessions.
+        </p>
+
+        <div class="chef-card">
+          <form id="cookBookingForm">
+            <div class="form-group">
+              <label for="bookingName">Guest name</label>
+              <input
+                type="text"
+                id="bookingName"
+                class="form-control"
+                placeholder="Guest full name"
+                required
+              />
+            </div>
+
+            <div class="form-group">
+              <label for="bookingPhone">Guest phone</label>
+              <input
+                type="tel"
+                id="bookingPhone"
+                class="form-control"
+                placeholder="Mobile number"
+                required
+              />
+            </div>
+
+            <div class="form-group">
+              <label for="bookingDate">Date</label>
+              <input type="date" id="bookingDate" class="form-control" required />
+            </div>
+
+            <div class="form-group">
+              <label for="bookingTime">Time</label>
+              <input type="time" id="bookingTime" class="form-control" required />
+            </div>
+
+            <div class="form-group">
+              <label for="bookingGuests">Number of guests</label>
+              <input
+                type="number"
+                id="bookingGuests"
+                class="form-control"
+                min="1"
+                placeholder="e.g. 4"
+                required
+              />
+            </div>
+
+            <div class="form-group">
+              <label for="bookingNotes">Menu / notes</label>
+              <textarea
+                id="bookingNotes"
+                class="form-control"
+                rows="3"
+                placeholder="Preferred dishes, allergies, special notes"
+              ></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-primary" style="width: 100%">
+              Save booking request (demo)
+            </button>
+
+            <div id="bookingMessage" class="success hidden mt-2"></div>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <div class="container">
+        <span>© 2026 HomeChef.</span>
+      </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+    <script>
+      // Fill contact from stored chef profile
+      const chef = getCurrentChef() || {};
+      document.getElementById('chefNameDisplay').textContent =
+        chef.name ? 'Chef ' + chef.name : 'Chef';
+      document.getElementById('chefEmailDisplay').textContent =
+        chef.email || '—';
+      document.getElementById('chefCuisineDisplay').textContent =
+        chef.speciality || '—';
+      document.getElementById('chefCityDisplay').textContent =
+        chef.city || '—';
+
+      // Simple demo booking handler (no backend)
+      document
+        .getElementById('cookBookingForm')
+        .addEventListener('submit', function (e) {
+          e.preventDefault();
+          const msg = document.getElementById('bookingMessage');
+          msg.textContent =
+            'Booking request saved (demo only). In a real app this would go to your database or email.';
+          msg.classList.remove('hidden');
+          msg.classList.add('success');
+          this.reset();
+        });
+    </script>
+  </body>
+</html>

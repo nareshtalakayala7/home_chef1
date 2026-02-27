@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Chef Profile - HomeChef</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <div class="auth-wrapper">
+      <div class="auth-card">
+        
+        <div class="tagline">Your kitchen</div>
+        <h1>Chef profile</h1>
+        <p>Complete your profile so guests can find and trust your kitchen.</p>
+
+        <form id="chefProfileForm">
+          <div class="form-group">
+            <label for="chefProfileName">Full name</label>
+            <input
+              type="text"
+              id="chefProfileName"
+              class="form-control"
+              required
+            />
+          </div>
+
+          <div class="form-group">
+            <label for="chefProfileEmail">Email</label>
+            <input
+              type="email"
+              id="chefProfileEmail"
+              class="form-control"
+              required
+            />
+          </div>
+
+          <div class="form-group">
+            <label for="chefProfileCuisine">Primary cuisine</label>
+            <input
+              type="text"
+              id="chefProfileCuisine"
+              class="form-control"
+              placeholder="e.g. Andhra meals, Telangana, Bakery"
+            />
+          </div>
+
+          <div class="form-group">
+            <label for="chefProfileCity">City / Area</label>
+            <input
+              type="text"
+              id="chefProfileCity"
+              class="form-control"
+              placeholder="e.g. Hyderabad - Madhapur"
+            />
+          </div>
+
+          <div class="form-group">
+            <label for="chefProfileBio">Short bio</label>
+            <textarea
+              id="chefProfileBio"
+              class="form-control"
+              rows="3"
+              placeholder="Tell guests about your cooking style and kitchen."
+            ></textarea>
+          </div>
+
+          <button type="submit" class="btn btn-primary" style="width: 100%">
+            Save chef profile
+          </button>
+
+          <div id="chefProfileMessage" class="success hidden"></div>
+        </form>
+
+        <div class="mt-2">
+          <a href="chef_dashboard.html" class="link">Skip for now → Dashboard</a>
+        </div>
+      </div>
+    </div>
+
+    <script src="js/script.js"></script>
+    <script src="js/auth.js"></script>
+  </body>
+</html>

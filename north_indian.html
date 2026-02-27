@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>North-Indian Specials - HomeChef</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+<header>
+  <div class="container nav">
+    <div class="logo">Home<span>Chef</span></div>
+    <nav>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="chefs.html">Chefs</a></li>
+        <li><a href="cart.html">Cart</a></li>
+        <li><a href="help.html">Help</a></li>
+      </ul>
+    </nav>
+    <div class="nav-cta">
+      <span data-auth-nav class="chip">Login / Sign up</span>
+    </div>
+  </div>
+</header>
+
+<main class="container">
+
+<section class="page-header">
+  <div class="breadcrumbs">
+    <a href="index.html" class="link">Home</a> ·
+    <a href="index.html#cuisines" class="link">Cuisines</a> · North-Indian
+  </div>
+  <h1>North-Indian Specials</h1>
+  <p class="section-subtitle">
+    Spicy, rustic and traditional North-Indian homemade dishes.
+  </p>
+</section>
+
+<section>
+<div class="grid">
+
+<!-- 1 -->
+<article class="card dish-card">
+  <div class="card-media">
+    <img src="https://images.pexels.com/photos/70497/pexels-photo-70497.jpeg" alt="Hyderabadi Biryani">
+  </div>
+  <div class="card-body">
+    <div class="card-title">Hyderabadi Biryani</div>
+    <div class="card-meta">Authentic dum style Telangana biryani.</div>
+    <div class="card-footer">
+      <span class="price">₹240</span>
+      <button class="btn btn-primary"
+        onclick="addToCart({id:'tel1',name:'Hyderabadi Biryani',price:240})">
+        Add to cart
+      </button>
+    </div>
+  </div>
+</article>
+
+<!-- 2 -->
+<article class="card dish-card">
+  <div class="card-media">
+    <img src="https://images.pexels.com/photos/1633525/pexels-photo-1633525.jpeg" alt="Mutton Dalcha">
+  </div>
+  <div class="card-body">
+    <div class="card-title">Mutton Dalcha</div>
+    <div class="card-meta">Lentils cooked with mutton and spices.</div>
+    <div class="card-footer">
+      <span class="price">₹260</span>
+      <button class="btn btn-primary"
+        onclick="addToCart({id:'tel2',name:'Mutton Dalcha',price:260})">
+        Add to cart
+      </button>
+    </div>
+  </div>
+</article>
+
+<!-- 3 -->
+<article class="card dish-card">
+  <div class="card-media">
+    <img src="https://images.pexels.com/photos/4110001/pexels-photo-4110001.jpeg" alt="Bagara Rice">
+  </div>
+  <div class="card-body">
+    <div class="card-title">Bagara Rice</div>
+    <div class="card-meta">Fragrant rice cooked with whole spices.</div>
+    <div class="card-footer">
+      <span class="price">₹150</span>
+      <button class="btn btn-primary"
+        onclick="addToCart({id:'tel3',name:'Bagara Rice',price:150})">
+        Add to cart
+      </button>
+    </div>
+  </div>
+</article>
+
+<!-- 4 -->
+<article class="card dish-card">
+  <div class="card-media">
+    <img src="https://images.pexels.com/photos/769289/pexels-photo-769289.jpeg" alt="Sarva Pindi">
+  </div>
+  <div class="card-body">
+    <div class="card-title">Sarva Pindi</div>
+    <div class="card-meta">Traditional rice flour Telangana snack.</div>
+    <div class="card-footer">
+      <span class="price">₹120</span>
+      <button class="btn btn-primary"
+        onclick="addToCart({id:'tel4',name:'Sarva Pindi',price:120})">
+        Add to cart
+      </button>
+    </div>
+  </div>
+</article>
+
+<!-- 5 -->
+<article class="card dish-card">
+  <div class="card-media">
+    <img src="https://images.pexels.com/photos/958545/pexels-photo-958545.jpeg" alt="Mirchi Ka Salan">
+  </div>
+  <div class="card-body">
+    <div class="card-title">Mirchi Ka Salan</div>
+    <div class="card-meta">Spicy chilli curry served with biryani.</div>
+    <div class="card-footer">
+      <span class="price">₹140</span>
+      <button class="btn btn-primary"
+        onclick="addToCart({id:'tel5',name:'Mirchi Ka Salan',price:140})">
+        Add to cart
+      </button>
+    </div>
+  </div>
+</article>
+
+
+ 
+
+</div>
+</section>
+
+</main>
+
+<footer>
+  <div class="container">
+    <span>© 2026 HomeChef.</span>
+  </div>
+</footer>
+
+<script src="js/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>User Login - HomeChef</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <div class="auth-wrapper">
+      <div class="auth-card">
+        <div class="tagline">Welcome </div>
+        <h1>User login</h1>
+        <p>Log in to reorder your favourite home‑cooked dishes.</p>
+
+        <form id="userLoginForm">
+          <div class="form-group">
+            <label for="userEmail">Email</label>
+            <input
+              type="email"
+              id="userEmail"
+              class="form-control"
+              placeholder="you@example.com"
+              required
+            />
+          </div>
+
+          <div class="form-group">
+            <label for="userPassword">Password</label>
+            <input
+              type="password"
+              id="userPassword"
+              class="form-control"
+              placeholder="Your password"
+              required
+            />
+          </div>
+
+          <button type="submit" class="btn btn-primary" style="width: 100%">
+            Login
+          </button>
+
+          <div class="form-footer">
+            <span>New to HomeChef?</span>
+            <a href="user_signup.html" class="link">Create user account</a>
+          </div>
+
+          <div id="userLoginMessage" class="error hidden"></div>
+        </form>
+
+        <div class="mt-2">
+          <a href="index.html" class="link">← Back to home</a>
+        </div>
+      </div>
+    </div>
+
+    <script src="js/script.js"></script>
+    <script src="js/auth.js"></script>
+  </body>
+</html>
